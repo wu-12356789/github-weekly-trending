@@ -1,30 +1,30 @@
 {
   "openclaw/openclaw": {
     "full_name": "openclaw/openclaw",
-    "stars": 394903,
-    "forks": 82941,
-    "open_issues": 8618,
-    "updated_at": "2026-11-20T15:50:10Z",
-    "latest_release": "v2026.11.6",
-    "collected_at": "2026-11-21T00:52:20.516763+09:00"
+    "stars": 395344,
+    "forks": 83017,
+    "open_issues": 9322,
+    "updated_at": "2026-11-27T16:56:42Z",
+    "latest_release": "v2026.11.10",
+    "collected_at": "2026-11-28T02:06:55.435392+09:00"
   },
   "n8n-io/n8n": {
     "full_name": "n8n-io/n8n",
-    "stars": 211521,
-    "forks": 61607,
-    "open_issues": 1225,
-    "updated_at": "2026-11-20T15:24:31Z",
-    "latest_release": "n8n@2.48.7",
-    "collected_at": "2026-11-21T00:52:20.516763+09:00"
+    "stars": 212396,
+    "forks": 61691,
+    "open_issues": 1290,
+    "updated_at": "2026-11-27T17:03:41Z",
+    "latest_release": "n8n@2.49.8",
+    "collected_at": "2026-11-28T02:06:55.435392+09:00"
   },
   "ollama/ollama": {
     "full_name": "ollama/ollama",
-    "stars": 187743,
-    "forks": 19185,
-    "open_issues": 4694,
-    "updated_at": "2026-11-20T15:29:28Z",
-    "latest_release": "v0.40.16",
-    "collected_at": "2026-11-21T00:52:20.516763+09:00"
+    "stars": 188300,
+    "forks": 19232,
+    "open_issues": 4796,
+    "updated_at": "2026-11-27T17:05:15Z",
+    "latest_release": "v0.40.18",
+    "collected_at": "2026-11-28T02:06:55.435392+09:00"
   },
   "Significant-Gravitas/AutoGPT": {
     "full_name": "Significant-Gravitas/AutoGPT",
@@ -37,30 +37,30 @@
   },
   "anomalyco/opencode": {
     "full_name": "anomalyco/opencode",
-    "stars": 228180,
-    "forks": 30993,
-    "open_issues": 4017,
-    "updated_at": "2026-11-20T15:48:43Z",
+    "stars": 229601,
+    "forks": 31269,
+    "open_issues": 4140,
+    "updated_at": "2026-11-27T17:05:45Z",
     "latest_release": "v1.19.6",
-    "collected_at": "2026-11-21T00:52:20.516763+09:00"
+    "collected_at": "2026-11-28T02:06:55.435392+09:00"
   },
   "microsoft/vscode": {
     "full_name": "microsoft/vscode",
-    "stars": 195704,
-    "forks": 43892,
-    "open_issues": 21713,
-    "updated_at": "2026-11-20T14:46:43Z",
-    "latest_release": "1.147.0",
-    "collected_at": "2026-11-21T00:52:20.516763+09:00"
+    "stars": 195839,
+    "forks": 43914,
+    "open_issues": 21905,
+    "updated_at": "2026-11-27T17:05:20Z",
+    "latest_release": "1.148.0",
+    "collected_at": "2026-11-28T02:06:55.435392+09:00"
   },
   "mattpocock/skills": {
     "full_name": "mattpocock/skills",
-    "stars": 328626,
-    "forks": 27614,
-    "open_issues": 260,
-    "updated_at": "2026-11-20T15:50:07Z",
+    "stars": 334117,
+    "forks": 28116,
+    "open_issues": 257,
+    "updated_at": "2026-11-27T17:05:53Z",
     "latest_release": "v1.3.2",
-    "collected_at": "2026-11-21T00:52:20.516763+09:00"
+    "collected_at": "2026-11-28T02:06:55.435392+09:00"
   },
   "CluvexStudio/Aether": {
     "full_name": "CluvexStudio/Aether",
@@ -82,21 +82,21 @@
   },
   "yt-dlp/yt-dlp": {
     "full_name": "yt-dlp/yt-dlp",
-    "stars": 209359,
-    "forks": 18501,
+    "stars": 211155,
+    "forks": 18710,
     "open_issues": 2793,
-    "updated_at": "2026-11-20T15:38:42Z",
-    "latest_release": "2026.10.26",
-    "collected_at": "2026-11-21T00:52:20.516763+09:00"
+    "updated_at": "2026-11-27T17:02:33Z",
+    "latest_release": "2026.11.23",
+    "collected_at": "2026-11-28T02:06:55.435392+09:00"
   },
   "react/react": {
     "full_name": "react/react",
-    "stars": 252838,
-    "forks": 52814,
-    "open_issues": 1577,
-    "updated_at": "2026-11-20T15:44:51Z",
+    "stars": 252979,
+    "forks": 51879,
+    "open_issues": 1604,
+    "updated_at": "2026-11-27T17:00:27Z",
     "latest_release": "v19.3.1",
-    "collected_at": "2026-11-21T00:52:20.516763+09:00"
+    "collected_at": "2026-11-28T02:06:55.435392+09:00"
   },
   "andrewyng/openworker": {
     "full_name": "andrewyng/openworker",
@@ -109,12 +109,12 @@
   },
   "affaan-m/ECC": {
     "full_name": "affaan-m/ECC",
-    "stars": 307643,
-    "forks": 45287,
-    "open_issues": 137,
-    "updated_at": "2026-11-20T15:52:03Z",
+    "stars": 311675,
+    "forks": 45775,
+    "open_issues": 233,
+    "updated_at": "2026-11-27T17:06:50Z",
     "latest_release": "v2.2.3",
-    "collected_at": "2026-11-21T00:52:20.516763+09:00"
+    "collected_at": "2026-11-28T02:06:55.435392+09:00"
   },
   "wassgha/rescript": {
     "full_name": "wassgha/rescript",
@@ -208,11 +208,11 @@
   },
   "NousResearch/hermes-agent": {
     "full_name": "NousResearch/hermes-agent",
-    "stars": 264916,
-    "forks": 59848,
-    "open_issues": 54068,
-    "updated_at": "2026-11-20T15:51:25Z",
-    "latest_release": "v0.23.3",
-    "collected_at": "2026-11-21T00:52:20.516763+09:00"
+    "stars": 266588,
+    "forks": 60492,
+    "open_issues": 54796,
+    "updated_at": "2026-11-27T16:56:35Z",
+    "latest_release": "v0.23.4",
+    "collected_at": "2026-11-28T02:06:55.435392+09:00"
   }
 }
